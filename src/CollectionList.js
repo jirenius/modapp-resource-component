@@ -30,7 +30,7 @@ class CollectionList extends RootElem {
 		this.subTagName = opt.subTagName || 'div';
 		this.subClassName = opt.subClassName || null;
 		this.animType = opt.horizontal ? 'slideHorizontal' : 'slideVertical';
-		this.duration = opt.duration || null;
+		this.duration = typeof opt.duration == 'number' ? opt.duration : null;
 
 		this.components = null;
 		this.removedComponents = [];
