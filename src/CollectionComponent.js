@@ -1,4 +1,4 @@
-import CollectionListener from './utils/CollectionListener';
+import CollectionListener from './utils/CollectionListener.js';
 
 /**
  * Update callback function

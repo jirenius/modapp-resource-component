@@ -1,5 +1,5 @@
 import { Txt } from 'modapp-base-component';
-import ModelListener from './utils/ModelListener';
+import ModelListener from './utils/ModelListener.js';
 
 /**
  * A text component based on an model

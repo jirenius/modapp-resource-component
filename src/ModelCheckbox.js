@@ -1,5 +1,5 @@
 import { Checkbox } from 'modapp-base-component';
-import ModelListener from './utils/ModelListener';
+import ModelListener from './utils/ModelListener.js';
 
 /**
  * A checkbox component based on an model

@@ -1,5 +1,5 @@
 import { Button } from 'modapp-base-component';
-import ModelListener from './utils/ModelListener';
+import ModelListener from './utils/ModelListener.js';
 
 /**
  * A button component based on an model

@@ -1,4 +1,4 @@
-import ModelListener from './utils/ModelListener';
+import ModelListener from './utils/ModelListener.js';
 
 
 /**
